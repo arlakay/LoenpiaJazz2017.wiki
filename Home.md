@@ -1,1 +1,3 @@
-Welcome to the LoenpiaJazz2017 wiki!
+Welcome to the Loenpia Jazz 2017 Mobile App wiki!
+
+
